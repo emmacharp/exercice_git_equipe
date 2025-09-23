@@ -1,3 +1,2 @@
 // Auteur : Philippe Cossette
-console.log("test")
-
+console.log("test");
