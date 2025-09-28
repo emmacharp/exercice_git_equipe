@@ -1,3 +1,3 @@
-// Auteur : Jonathan Martel
+// Auteur : Chantal Pépin
 console.log("test")
 
