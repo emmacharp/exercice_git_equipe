@@ -1,3 +1,2 @@
-// Auteur : Jonathan Martel
-console.log("test")
-
+// Auteur : Jessica St-Pierre Gagne
+console.log("test");
